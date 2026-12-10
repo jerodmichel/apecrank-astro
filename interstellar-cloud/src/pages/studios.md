@@ -128,9 +128,9 @@ a:hover { color: #c084fc; text-decoration: underline; }
   </div>
 
   <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 2.5rem; margin: 1rem 0 2rem 0; font-family: monospace; font-weight: 800; letter-spacing: 0.1em;">
-    <a href="https://rampartchess.com/" target="_blank">[PLAY NOW]</a>
-    <a href="https://rampartchess.com/rules" target="_blank">[RULEBOOK]</a>
-    <a href="https://rampartchess.com/tutorial" target="_blank">[TUTORIAL]</a>
+    <a href="https://rampartchess.com/" target="_blank" style="color: #006688 !important; font-size: 1.0rem; text-decoration: none;">[PLAY NOW]</a>
+    <a href="https://rampartchess.com/rules" target="_blank" style="color: #006688 !important; font-size: 1.0rem; text-decoration: none;">[RULEBOOK]</a>
+    <a href="https://rampartchess.com/tutorial" target="_blank" style="color: #006688 !important; font-size: 1.0rem; text-decoration: none;">[TUTORIAL]</a>
   </div>
 
   <div style="max-width: 640px; margin: 0 auto 2rem auto;">
