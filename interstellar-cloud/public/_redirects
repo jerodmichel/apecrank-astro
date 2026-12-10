@@ -86,3 +86,6 @@
 /2026/* /archives/ 301
 /feeds/* /rss.xml 301
 /search/label/* /tags/ 301
+
+# Short links (used on resume)
+/scholar https://scholar.google.com/citations?user=Fky9K5EAAAAJ 302
