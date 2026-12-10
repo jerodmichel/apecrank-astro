@@ -142,12 +142,12 @@ a:hover { color: #c084fc; text-decoration: underline; }
       <video src="/rampart/board-tour.mp4" autoplay muted loop playsinline style="width: 100%; height: auto; display: block;" aria-label="Board tour"></video>
     </a>
     <a href="https://rampartchess.com/tutorial" target="_blank" style="width: 100%;">
-      <video src="/rampart/casting-21.mp4" autoplay muted loop playsinline style="width: 100%; height: auto; display: block;" aria-label="Casting with cards"></video>
+      <video src="/rampart/example-game.mp4" autoplay muted loop playsinline style="width: 100%; height: auto; display: block;" aria-label="An example game from start to finish"></video>
     </a>
   </div>
 
   <div style="max-width: 640px; margin: 2rem auto 0 auto;">
-    <iframe width="100%" height="360" src="https://www.youtube-nocookie.com/embed/BTHldMzdW_0" title="Rampart Chess - Lesson 1: Intro &amp; Layout" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display: block;"></iframe>
+    <iframe width="100%" height="360" src="https://www.youtube-nocookie.com/embed/i_nr4_rm10Y" title="Rampart Chess - Lesson 1: Intro &amp; Layout (Online)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display: block;"></iframe>
   </div>
 <br><br><br>
   <!-- Legacy Rampart Section -->
