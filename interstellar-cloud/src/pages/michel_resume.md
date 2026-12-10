@@ -95,10 +95,10 @@ Certified Pharmacy Technician (CPhT) with dual background in advanced mathematic
 
 ## Certifications & Licensure
 *   **CPhT (Certified Pharmacy Technician)** — Exp. 06/2028
-*   **CompTIA Network+** — 12/2026
-*   **CompTIA A+** — Exp. 09/17/2028
+*   **CompTIA Network+** — Exp. 12/2029
+*   **CompTIA A+** — Exp. 12/2029
 *   **CompTIA Security+** — In progress
-*   **Oregon Pharmacy Technician License** — Exp. 06/2026
+*   **Oregon Pharmacy Technician License** — Exp. 06/30/2028
 *   **ASHP Med History Certificate** — Current
 
 ## Education
