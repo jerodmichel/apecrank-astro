@@ -45,7 +45,7 @@ description: "Notes from China: Bibliography."
 }
 </style>
 
-<p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-41-chen-pings.html">Previous Chapter</a>&nbsp;
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-41/">Previous Chapter</a>&nbsp;
 
 
 </p><p align="center" class="western" style="line-height: 100%; margin-bottom: 0in;"><br><br>
@@ -249,7 +249,7 @@ Yingying. “Thirty-six Stratagems.” <span lang="zh-CN">中國
 <div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><span style="color: #333333; font-family: inherit; font-size: large;">[30]
                  <span lang="zh-CN"><span lang="zh-CN">山海经
 </span></span><span lang="en-US">(translation of into
-simplified Chinese). Beijing Institute of Technology Press, 2020.</span></span></div><div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><span style="color: #333333; font-family: inherit; font-size: large;"><span lang="en-US">&nbsp;</span></span></div><div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><span style="color: #333333; font-family: inherit; font-size: large;"><span lang="en-US">&nbsp;</span></span></div><div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-41-chen-pings.html">Previous Chapter</a><span style="color: #333333; font-family: inherit; font-size: large;"><span lang="en-US"> <br /></span></span></div>
+simplified Chinese). Beijing Institute of Technology Press, 2020.</span></span></div><div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><span style="color: #333333; font-family: inherit; font-size: large;"><span lang="en-US">&nbsp;</span></span></div><div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><span style="color: #333333; font-family: inherit; font-size: large;"><span lang="en-US">&nbsp;</span></span></div><div class="western bib-entry" style="line-height: 100%; margin-bottom: 0in; text-align: left;"><a href="/posts/2026-07-02-notes-from-china-chapter-41/">Previous Chapter</a><span style="color: #333333; font-family: inherit; font-size: large;"><span lang="en-US"> <br /></span></span></div>
 
 <p><style type="text/css">p { margin-bottom: 0.1in; direction: ltr; color: #000000; line-height: 120%; orphans: 2; widows: 2; background: transparent }p.western { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 12pt; so-language: en-US }p.cjk { font-family: "Noto Sans CJK SC Regular"; font-size: 12pt; so-language: zh-CN }p.ctl { font-family: "FreeSans"; font-size: 12pt; so-language: hi-IN }a:link { color: #000080; so-language: zxx; text-decoration: underline }</style></p>
 <style>

@@ -9,7 +9,7 @@ description: "The eleventh stratagem: Make the Host and the Guest Exchange Roles
 ---
 
 
-<p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-29-deck-tree.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-31-beauty-trap.html">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">30</b> </p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-29/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-31/">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">30</b> </p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -291,7 +291,7 @@ chuān fǎn</span></p>
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333;">
--------------------------------------</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333;">&nbsp;</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-29-deck-tree.html">Previous Chapter</a></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-31-beauty-trap.html">Next Chapter</a><span style="color: #333333;"><br /></span></p>
+-------------------------------------</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333;">&nbsp;</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-29/">Previous Chapter</a></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-31/">Next Chapter</a><span style="color: #333333;"><br /></span></p>
 
 <p><style type="text/css">p { margin-bottom: 0.1in; direction: ltr; color: #000000; line-height: 120%; orphans: 2; widows: 2; background: transparent }p.western { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 12pt; so-language: en-US }p.cjk { font-family: "Noto Sans CJK SC Regular"; font-size: 12pt; so-language: zh-CN }p.ctl { font-family: "FreeSans"; font-size: 12pt; so-language: hi-IN }a:link { color: #000080; so-language: zxx; text-decoration: underline }</style></p><p><style type="text/css">p { margin-bottom: 0.1in; direction: ltr; color: #000000; line-height: 120%; orphans: 2; widows: 2; background: transparent }p.western { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 12pt; so-language: en-US }p.cjk { font-family: "Noto Sans CJK SC Regular"; font-size: 12pt; so-language: zh-CN }p.ctl { font-family: "FreeSans"; font-size: 12pt; so-language: hi-IN }a:link { color: #000080; so-language: zxx; text-decoration: underline }</style></p>
 <style>

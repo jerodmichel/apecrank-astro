@@ -9,7 +9,7 @@ description: "The tenth stratagem: Hide a Knife Behind a Smile."
 ---
 
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-9-watch-fires.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-11-sacrifice.html">Next Chapter</a><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">10</b> </p><p></p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-9/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-11/">Next Chapter</a><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">10</b> </p><p></p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -348,12 +348,12 @@ its entrance [1],
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
 <br />
 
-</p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-9-watch-fires.html">Previous Chapter</a>
+</p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-9/">Previous Chapter</a>
 
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
-<a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-11-sacrifice.html">Next Chapter</a>
+<a href="/posts/2026-07-02-notes-from-china-chapter-11/">Next Chapter</a>
 
 </p>
 

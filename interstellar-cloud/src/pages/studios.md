@@ -121,9 +121,38 @@ a:hover { color: #c084fc; text-decoration: underline; }
 
 <br><br><br>
 
-  <!-- Rampart Section -->
+  <!-- Rampart Chess 2.0 Section -->
   <div style="text-align: left; margin-left: var(--text-nudge);">
-    <div class="section-title">Rampart Chess:</div>
+    <div class="section-title">Rampart Chess 2.0:</div>
+    <div class="section-subtitle">(Play online, against the AI, or on the tabletop)</div>
+  </div>
+
+  <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 2.5rem; margin: 1rem 0 2rem 0; font-family: monospace; font-weight: 800; letter-spacing: 0.1em;">
+    <a href="https://rampartchess.com/" target="_blank">[PLAY NOW]</a>
+    <a href="https://rampartchess.com/rules" target="_blank">[RULEBOOK]</a>
+    <a href="https://rampartchess.com/tutorial" target="_blank">[TUTORIAL]</a>
+  </div>
+
+  <div style="max-width: 640px; margin: 0 auto 2rem auto;">
+    <video src="/rampart/prolog.mp4" poster="/rampart/prolog-poster.jpg" controls preload="none" playsinline style="width: 100%; height: auto; display: block;" title="Rampart Chess prolog"></video>
+  </div>
+
+  <div class="grid-2-col" style="align-items: start;">
+    <a href="https://rampartchess.com/tutorial" target="_blank" style="width: 100%;">
+      <video src="/rampart/board-tour.mp4" autoplay muted loop playsinline style="width: 100%; height: auto; display: block;" aria-label="Board tour"></video>
+    </a>
+    <a href="https://rampartchess.com/tutorial" target="_blank" style="width: 100%;">
+      <video src="/rampart/casting-21.mp4" autoplay muted loop playsinline style="width: 100%; height: auto; display: block;" aria-label="Casting with cards"></video>
+    </a>
+  </div>
+
+  <div style="max-width: 640px; margin: 2rem auto 0 auto;">
+    <iframe width="100%" height="360" src="https://www.youtube-nocookie.com/embed/BTHldMzdW_0" title="Rampart Chess - Lesson 1: Intro &amp; Layout" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display: block;"></iframe>
+  </div>
+<br><br><br>
+  <!-- Legacy Rampart Section -->
+  <div style="text-align: left; margin-left: var(--text-nudge);">
+    <div class="section-title">Legacy Rampart:</div>
     <div class="section-subtitle">(A Game of Perfect Information)</div>
   </div>
 

@@ -8,7 +8,7 @@ tags: ["36 stratagems", "Chen Ping's Fifth Strategy", "characters", "chinese", "
 description: "The fourty-first stratagem: Chen Ping's Fifth Strategy."
 ---
 
-<p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-40-chen-pings.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-bibliography.html">Next Chapter</a>&nbsp; <br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">41</b> </p><p></p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-40/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-bibliography/">Next Chapter</a>&nbsp; <br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">41</b> </p><p></p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -243,10 +243,10 @@ xiànjǐng/quāntào</span></span></p>
 <br />
 
 </p>
-<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-40-chen-pings.html">Previous Chapter</a>
+<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-chapter-40/">Previous Chapter</a>
 
 </p>
-<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-bibliography.html">Next Chapter</a>
+<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-bibliography/">Next Chapter</a>
 
 </p>
 

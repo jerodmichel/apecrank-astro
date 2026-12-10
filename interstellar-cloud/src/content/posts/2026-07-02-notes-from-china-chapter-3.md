@@ -8,7 +8,7 @@ tags: ["36 stratagems", "Kill with a Borrowed Knife", "characters", "chinese", "
 description: "The third stratagem: Kill with a Borrowed Knife."
 ---
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-2-besiege-wei.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-4-wait-at.html">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">3</b> </p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-2/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-4/">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">3</b> </p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -373,7 +373,7 @@ huì/zhǔn bèi/jiāngyào</span></span></p>
 	</span><span style="color: #333333; font-family: Noto Sans CJK SC Regular; font-size: large;"><span lang="zh-CN">怎么从这座楼里出来？</span></span></p>
 </div>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333; font-size: large;">
--------------------------------------</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333; font-size: large;">&nbsp;</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-2-besiege-wei.html">Previous Chapter</a> <br /></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-4-wait-at.html">Next Chapter<br /></a></p>
+-------------------------------------</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333; font-size: large;">&nbsp;</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-2/">Previous Chapter</a> <br /></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-4/">Next Chapter<br /></a></p>
 
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><style type="text/css">p { margin-bottom: 0.1in; direction: ltr; color: #000000; line-height: 120%; orphans: 2; widows: 2; background: transparent }p.western { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 12pt; so-language: en-US }p.cjk { font-family: "Noto Sans CJK SC Regular"; font-size: 12pt; so-language: zh-CN }p.ctl { font-family: "FreeSans"; font-size: 12pt; so-language: hi-IN }a:link { color: #000080; so-language: zxx; text-decoration: underline }</style></p>
 

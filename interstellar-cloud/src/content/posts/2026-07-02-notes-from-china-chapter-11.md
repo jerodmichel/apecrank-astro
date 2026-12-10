@@ -9,7 +9,7 @@ description: "The eleventh stratagem: Sacrifice the Plum Tree to Preserve the Pe
 ---
 
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-10-hide-knife.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-12-lead-away.html">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">11&nbsp;&nbsp;</b> <br /></p><p>&nbsp;
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-10/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-12/">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">11&nbsp;&nbsp;</b> <br /></p><p>&nbsp;
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -368,12 +368,12 @@ yǐwéi</span></span></p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
 <br />
 
-</p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-10-hide-knife.html">Previous Chapter</a>
+</p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-10/">Previous Chapter</a>
 
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
-<a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-12-lead-away.html">Next Chapter</a>
+<a href="/posts/2026-07-02-notes-from-china-chapter-12/">Next Chapter</a>
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">

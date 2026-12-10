@@ -8,7 +8,7 @@ tags: ["36 stratagems", "Let the Enemy's Own Spy Sow Discord in the Enemy Camp",
 description: "The eleventh stratagem: Let the Enemy's Own Spy Sow Discord in the Enemy Camp."
 ---
 
-<p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-32-empty-city.html">Previous Chapter</a></p><p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-34-inflict.html">Next Chapter</a>&nbsp;<br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">33</b> </p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-32/">Previous Chapter</a></p><p><a href="/posts/2026-07-02-notes-from-china-chapter-34/">Next Chapter</a>&nbsp;<br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">33</b> </p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -288,10 +288,10 @@ Characters: <br /></span></b></p><p><b></b>
 <br />
 
 </p>
-<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-32-empty-city.html">Previous Chapter</a>
+<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-chapter-32/">Previous Chapter</a>
 
 </p>
-<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-34-inflict.html">Next Chapter</a>
+<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-chapter-34/">Next Chapter</a>
 
 </p>
 

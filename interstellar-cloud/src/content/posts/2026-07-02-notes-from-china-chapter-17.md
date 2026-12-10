@@ -10,7 +10,7 @@ description: "The seventeenth stratagem: Cast Out a Brick to Secure Jade."
 
 
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-16-in-order-to.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-18-defeat.html">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">17</b> </p><p><br /></p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-16/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-18/">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">17</b> </p><p><br /></p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -244,11 +244,11 @@ subsequently hurled into to the topmost position [1],
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
-&nbsp;</p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-16-in-order-to.html">Previous Chapter</a>
+&nbsp;</p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><a href="/posts/2026-07-02-notes-from-china-chapter-16/">Previous Chapter</a>
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
-<a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-18-defeat.html">Next Chapter</a>
+<a href="/posts/2026-07-02-notes-from-china-chapter-18/">Next Chapter</a>
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">

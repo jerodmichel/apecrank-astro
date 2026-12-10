@@ -9,7 +9,7 @@ description: "The seventh stratagem: Create Something out of Nothing."
 ---
 
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-6-make-feint.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-8-openly.html">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">7&nbsp;</b> &nbsp;&nbsp;</p><p>&nbsp;</p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-6/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-8/">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">7&nbsp;</b> &nbsp;&nbsp;</p><p>&nbsp;</p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -405,10 +405,10 @@ Characters:</b></span></p><p class="western" style="line-height: 100%; margin-bo
 	29)  <span style="font-family: Noto Sans CJK SC Regular;"><span lang="zh-CN">他很难过，因为他的狗死了。</span></span></span></p>
 </div>
 <br><br><br>
-<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-6-make-feint.html">Previous Chapter</a>
+<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-chapter-6/">Previous Chapter</a>
 
 </p>
-<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-8-openly.html">Next Chapter</a><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-8-openly.html"></a>
+<p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-chapter-8/">Next Chapter</a><a href="/posts/2026-07-02-notes-from-china-chapter-8/"></a>
 
 </p>
 

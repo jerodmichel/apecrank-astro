@@ -9,7 +9,7 @@ description: "The twenty-first stratagem: The Golden Cicada Sloughs off Its Shel
 ---
 
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-20-disturb.html">Previous Chapter</a>&nbsp;</p><p><a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-22-shut-door.html">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">21</b> </p><p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-20/">Previous Chapter</a>&nbsp;</p><p><a href="/posts/2026-07-02-notes-from-china-chapter-22/">Next Chapter</a><br /></p><p><br /></p><p><b style="color: #333333; font-size: 9em;"></b></p><p><b style="color: #333333; font-size: 9em;">21</b> </p><p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -308,11 +308,11 @@ zài…</span></span></p>
 </div>
 <p class="western" style="line-height: 100%; margin-bottom: 0in;"><br />
 
-</p><p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-20-disturb.html">Previous Chapter</a>
+</p><p class="western" style="line-height: 100%; margin-bottom: 0in;"><a href="/posts/2026-07-02-notes-from-china-chapter-20/">Previous Chapter</a>
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">
-<a href="https://apecrank.blogspot.com/2011/04/notes-from-china-chapter-22-shut-door.html">Next Chapter</a>
+<a href="/posts/2026-07-02-notes-from-china-chapter-22/">Next Chapter</a>
 
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;">

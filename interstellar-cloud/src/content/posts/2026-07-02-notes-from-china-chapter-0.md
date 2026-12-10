@@ -8,7 +8,7 @@ tags: ["mandarin", "hexagrams", "chinese"]
 description: "The introduction and strategic framework."
 ---
 
-<p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-1-deceive.html">Next Chapter</a><b style="color: #333333; font-family: inherit;"><span>&nbsp;</span></b></p>
+<p><a href="/posts/2026-07-02-notes-from-china-chapter-1/">Next Chapter</a><b style="color: #333333; font-family: inherit;"><span>&nbsp;</span></b></p>
 
 <style>
   /* Target the article and everything inside it to force the look */
@@ -1231,7 +1231,7 @@ yin-yang forces transform one another.</span></p>
 </p>
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333; font-family: inherit; font-size: large;">
 For a more thorough introduction to the <i>Yijing</i>, the reader is
-referred to [1], [2] and [28].</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333; font-family: inherit; font-size: large;">&nbsp;</span></p><a href="https://apecrank.blogspot.com/2011/03/notes-from-china-chapter-1-deceive.html">Next Chapter</a>
+referred to [1], [2] and [28].</span></p><p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="color: #333333; font-family: inherit; font-size: large;">&nbsp;</span></p><a href="/posts/2026-07-02-notes-from-china-chapter-1/">Next Chapter</a>
 
 <p class="western" style="line-height: 100%; margin-bottom: 0in; text-decoration: none;"><span style="font-family: inherit;"><style type="text/css">p { margin-bottom: 0.1in; direction: ltr; color: #000000; line-height: 120%; orphans: 2; widows: 2; background: transparent }p.western { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 12pt; so-language: en-US }p.cjk { font-family: "Noto Sans CJK SC Regular"; font-size: 12pt; so-language: zh-CN }p.ctl { font-family: "FreeSans"; font-size: 12pt; so-language: hi-IN }a:link { color: #000080; so-language: zxx; text-decoration: underline }</style><span style="color: #333333;">&nbsp;</span><span style="color: #333333;"> </span></span></p>
 
