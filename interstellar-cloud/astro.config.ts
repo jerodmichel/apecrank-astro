@@ -29,6 +29,9 @@ export default defineConfig({
     sitemap({
       filter: page =>
         !page.includes("/tags/") &&
+        !/\/posts\/\d+\/$/.test(page) &&
+        !page.endsWith("/search/") &&
+        !page.endsWith("/rampart_rulebook/") &&
         (config.features?.showArchives !== false || !page.endsWith("/archives/")),
     }),
   ],
