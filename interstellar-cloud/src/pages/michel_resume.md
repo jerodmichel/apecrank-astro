@@ -74,11 +74,12 @@ title: "Resume"
 
 <div class="resume-container">
 
-# Jerod E. Michel, CPhT, A+
-**Phone:** (805) 812-5306 | **Email:** samarkand_city@126.com | **Location:** Medford, OR
+# Jerod E. Michel, CPhT, A+, Network+
+**Phone:** (805) 812-5306 | **Email:** samarkand_city@126.com | **Location:** Medford, OR<br>
+**LinkedIn:** [linkedin.com/in/jerod-michel-26399933](https://www.linkedin.com/in/jerod-michel-26399933/) | **GitHub:** [github.com/jerodmichel](https://github.com/jerodmichel) | **Google Scholar:** [apecrank.net/scholar](/scholar)
 
 ## Summary
-Certified Pharmacy Technician (CPhT) with dual background in advanced mathematics and information systems (M.S./Ph.D. level), and hands-on healthcare IT applications. Experienced in pharmacy information systems (Nexgen), scripting (Python, Bash, LISP), Linux OS, hardware troubleshooting (CompTIA A+), and regulatory compliance (HIPAA, DEA, USP 797). Recent inpatient and medication history experience at Providence Medford Medical Center with direct patient-facing use of Epic platform. Seeking IT/Informatics role in healthcare bridging clinical workflows with technical systems — particularly within Epic or similar EHR/pharmacy informatics environments.
+Certified Pharmacy Technician (CPhT) with dual background in advanced mathematics and information systems (M.S./Ph.D. level), and hands-on healthcare IT applications. Experienced in pharmacy information systems (Nexgen), scripting (Python, Bash, LISP), Linux OS, hardware troubleshooting and networking (CompTIA A+ and Network+, now working toward Security+), and regulatory compliance (HIPAA, DEA, USP 797). Recent inpatient and medication history experience at Providence Medford Medical Center with direct patient-facing use of Epic platform. Seeking IT/Informatics role in healthcare bridging clinical workflows with technical systems — particularly within Epic or similar EHR/pharmacy informatics environments.
 
 ## Technical & IT Competencies
 
@@ -94,7 +95,9 @@ Certified Pharmacy Technician (CPhT) with dual background in advanced mathematic
 
 ## Certifications & Licensure
 *   **CPhT (Certified Pharmacy Technician)** — Exp. 06/2028
+*   **CompTIA Network+** — 12/2026
 *   **CompTIA A+** — Exp. 09/17/2028
+*   **CompTIA Security+** — In progress
 *   **Oregon Pharmacy Technician License** — Exp. 06/2026
 *   **ASHP Med History Certificate** — Current
 
@@ -112,6 +115,7 @@ Certified Pharmacy Technician (CPhT) with dual background in advanced mathematic
 **Providence Medford Medical Center**, Medford, OR — *03/2024 to Present*
 *   Perform medication history interviews in patient-facing role within hospital setting.
 *   Extensive daily use of Epic platform for medication reconciliation, documentation, and data retrieval.
+*   Navigate outside records in Epic, Surescripts and Care Everywhere to confirm medication information, including patients' current medications and last doses.
 *   Hold ASHP Med History Certificate adhering to best practices in accuracy and patient safety.
 *   Collaborate with nursing, pharmacy, and medical staff to resolve discrepancies in home medication lists.
 
