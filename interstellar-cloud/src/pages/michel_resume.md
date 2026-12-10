@@ -161,15 +161,7 @@ Certified Pharmacy Technician (CPhT) with dual background in advanced mathematic
 
 ## References
 
-| Name | Title | Organization | Contact |
-| :--- | :--- | :--- | :--- |
-| **Larry Bernard** | Pharmacist | Safeway Pharmacy (North Medford) | (541) 621-7222 |
-| **Eric Snyder** | Managing Pharmacist | Genoa (North Medford) | (458) 226-0226 |
-| **Mark Vance, PharmD** | Inpatient Pharmacy Operations Manager | Providence Medford Medical Center | (541) 732-5000 |
-| **Michael Lanning, PharmD** | Inpatient Pharmacy Director | Providence Medford Medical Center | (541) 732-5000 |
-| **Dr. Qi Wang** | Postdoc Supervisor | SUSTech (CS Dept.) | wangqi@sustc.edu.cn |
-| **Dr. Tao Feng** | Ph.D. Mentor | Zhejiang University (Math) | tfeng@zju.edu.cn |
+Available upon request.
 
-*(Additional references available upon request)*
 
 </div>
