@@ -97,7 +97,11 @@ const homePath = getRelativeLocaleUrl(locale, "");
 
   <!-- Middle Column (Image with restored top padding) -->
   <div style="display: flex; flex-direction: column; min-width: 0; margin-top: 0;">
-    <video src="/oracle.mp4" poster="/oracle-poster.jpg" autoplay muted loop playsinline aria-label="Åpecranꓘ logo" style="width: 100%; height: auto; display: block; mix-blend-mode: multiply; filter: invert(1) brightness(0.6) invert(1);"></video>
+    <div id="oracle-wrap" style="position: relative; margin-bottom: 22%;">
+      <!-- Shadow: same loop flipped at the feet line, sheared toward the south-east -->
+      <video id="oracle-shadow" src="/oracle.mp4" autoplay muted loop playsinline aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; pointer-events: none; transform-origin: 50% 95.5%; transform: skewX(52deg) scaleY(-0.3); mix-blend-mode: multiply; opacity: 0.65; filter: invert(1) brightness(0.75) invert(1) saturate(0.85) hue-rotate(8deg) blur(0.6px); -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,0.25) 70%, transparent 100%); mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,0.25) 70%, transparent 100%);"></video>
+      <video id="oracle-main" src="/oracle.mp4" poster="/oracle-poster.jpg" autoplay muted loop playsinline aria-label="Åpecranꓘ logo" style="position: relative; width: 100%; height: auto; display: block; mix-blend-mode: multiply; filter: invert(1) brightness(0.6) invert(1);"></video>
+    </div>
   </div>
 
   <!-- Right Column (Full Coptic text) -->
@@ -266,6 +270,14 @@ const homePath = getRelativeLocaleUrl(locale, "");
     div[style*="grid-template-columns"] > div:nth-child(2) a {
       align-items: flex-start !important;
     }
+
+    /* Phone: the oracle's shadow falls mostly downward, into the empty space below her */
+    #oracle-shadow {
+      transform: skewX(22deg) scaleY(-0.75) !important;
+    }
+    #oracle-wrap {
+      margin-bottom: 85% !important;
+    }
   }
 </style>
 </Layout>
@@ -277,6 +289,19 @@ const homePath = getRelativeLocaleUrl(locale, "");
     const baseRoot = import.meta.env.BASE_URL.replace(/\/?$/, "/");
     if (indexLayout?.layout) {
       sessionStorage.setItem("backUrl", indexLayout.homePath ?? baseRoot);
+    }
+
+    // Keep the oracle's shadow in step with her.
+    const main = document.getElementById("oracle-main") as HTMLVideoElement | null;
+    const shadow = document.getElementById("oracle-shadow") as HTMLVideoElement | null;
+    if (main && shadow) {
+      const sync = () => {
+        if (Math.abs(shadow.currentTime - main.currentTime) > 0.08) {
+          shadow.currentTime = main.currentTime;
+        }
+      };
+      main.addEventListener("timeupdate", sync);
+      main.addEventListener("seeked", sync);
     }
   });
 </script>
