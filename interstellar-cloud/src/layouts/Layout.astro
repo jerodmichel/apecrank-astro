@@ -142,6 +142,22 @@ const rssHref = getRelativeLocaleUrl(
   document.addEventListener('astro:page-load', () => {
     hljs.highlightAll();
   });
+
+  // ClientRouter builds the next page in a detached document, where Chrome
+  // tries to load each <video>, fails (MEDIA_ERR_SRC_NOT_SUPPORTED) and never
+  // retries once the video is on screen. Re-kick them after every navigation
+  // so autoplay clips (e.g. on /studios) start without a manual refresh.
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll('video').forEach((v) => {
+      if (v.error || v.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+        v.load();
+      }
+      if (v.autoplay && v.paused) {
+        v.muted = true; // phones only autoplay muted video
+        v.play().catch(() => {});
+      }
+    });
+  });
 </script>
 
 <style>

@@ -161,28 +161,44 @@ const ogImage = ogImageUrl
   </main>
 
   <!-- GISCUS COMMENTS -->
-  <div style="max-width: 900px; width: 100%; margin: 3rem auto; padding: 0 1rem; box-sizing: border-box;">
-    <script is:inline src="https://giscus.app/client.js"
-            data-repo="jerodmichel/apecrank-astro"
-            data-repo-id="R_kgDOTWgj3w"
-            data-category="General"
-            data-category-id="DIC_kwDOTWgj384DFMPy"
-            data-mapping="pathname"
-            data-strict="0"
-            data-reactions-enabled="0"
-            data-emit-metadata="0"
-            data-input-position="bottom"
-            data-theme="light"
-            data-lang="en"
-            crossorigin="anonymous"
-            async>
-    </script>
-  </div>
+  <!--
+    Giscus is injected by script on every page load (including Astro
+    ClientRouter soft navigations). A static <script src> tag only runs on
+    the first visit: Astro skips external scripts it has already executed,
+    so later posts would show no comments until a hard refresh.
+  -->
+  <div
+    id="giscus-container"
+    style="max-width: 900px; width: 100%; margin: 3rem auto; padding: 0 1rem; box-sizing: border-box;"
+  ></div>
 
   <Footer />
 </PostLayout>
 
 <script is:inline data-astro-rerun>
+  (function loadGiscus() {
+    const container = document.getElementById("giscus-container");
+    if (!container || container.querySelector("script, iframe")) return;
+    const s = document.createElement("script");
+    s.src = "https://giscus.app/client.js";
+    Object.entries({
+      repo: "jerodmichel/apecrank-astro",
+      repoId: "R_kgDOTWgj3w",
+      category: "General",
+      categoryId: "DIC_kwDOTWgj384DFMPy",
+      mapping: "pathname",
+      strict: "0",
+      reactionsEnabled: "0",
+      emitMetadata: "0",
+      inputPosition: "bottom",
+      theme: "light",
+      lang: "en",
+    }).forEach(([k, v]) => (s.dataset[k] = v));
+    s.crossOrigin = "anonymous";
+    s.async = true;
+    container.appendChild(s);
+  })();
+
   function createProgressBar() {
     const progressContainer = document.createElement("div");
     progressContainer.className =
