@@ -100,6 +100,19 @@ const homePath = getRelativeLocaleUrl(locale, "");
     <div id="oracle-wrap" style="position: relative; margin-bottom: 22%;">
       <!-- Shadow: same loop flipped at the feet line, sheared toward the south-east -->
       <video id="oracle-shadow" src="/oracle.mp4" autoplay muted loop playsinline aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; pointer-events: none; transform-origin: 50% 95.5%; transform: skewX(52deg) scaleY(-0.3); mix-blend-mode: multiply; opacity: 0.65; filter: invert(1) brightness(0.75) invert(1) saturate(0.85) hue-rotate(8deg) blur(0.6px); -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,0.25) 70%, transparent 100%); mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,0.25) 70%, transparent 100%);"></video>
+      <!-- Matte: her silhouette, glow included, painted in the panel color; erases the shadow only where she is -->
+      <video id="oracle-matte" src="/oracle.mp4" autoplay muted loop playsinline aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: auto; display: block; pointer-events: none; filter: url(#oracle-knockout);"></video>
+      <svg width="0" height="0" style="position: absolute;" aria-hidden="true" focusable="false">
+        <filter id="oracle-knockout" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1">
+          <!-- alpha from how far a pixel is from white (the figure is cyan, so red drops first) -->
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1 0 0 0 1" result="ink" />
+          <feComponentTransfer in="ink" result="matte">
+            <feFuncA type="linear" slope="16" intercept="-0.6" />
+          </feComponentTransfer>
+          <feFlood flood-color="#f1f5f9" result="panel" />
+          <feComposite in="panel" in2="matte" operator="in" />
+        </filter>
+      </svg>
       <video id="oracle-main" src="/oracle.mp4" poster="/oracle-poster.jpg" autoplay muted loop playsinline aria-label="Åpecranꓘ logo" style="position: relative; width: 100%; height: auto; display: block; mix-blend-mode: multiply; filter: invert(1) brightness(0.6) invert(1);"></video>
     </div>
   </div>
@@ -291,13 +304,17 @@ const homePath = getRelativeLocaleUrl(locale, "");
       sessionStorage.setItem("backUrl", indexLayout.homePath ?? baseRoot);
     }
 
-    // Keep the oracle's shadow in step with her.
+    // Keep the oracle's shadow and matte in step with her.
     const main = document.getElementById("oracle-main") as HTMLVideoElement | null;
-    const shadow = document.getElementById("oracle-shadow") as HTMLVideoElement | null;
-    if (main && shadow) {
+    const followers = ["oracle-shadow", "oracle-matte"]
+      .map(id => document.getElementById(id) as HTMLVideoElement | null)
+      .filter((v): v is HTMLVideoElement => v !== null);
+    if (main && followers.length) {
       const sync = () => {
-        if (Math.abs(shadow.currentTime - main.currentTime) > 0.08) {
-          shadow.currentTime = main.currentTime;
+        for (const v of followers) {
+          if (Math.abs(v.currentTime - main.currentTime) > 0.08) {
+            v.currentTime = main.currentTime;
+          }
         }
       };
       main.addEventListener("timeupdate", sync);
